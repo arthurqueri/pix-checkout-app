@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: pix-checkout-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pixcheckout
+    username: pixcheckout
+    password: pixcheckout
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+server:
+  port: 8080
