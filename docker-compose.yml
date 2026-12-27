@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: pixcheckout
+      POSTGRES_USER: pixcheckout
+      POSTGRES_PASSWORD: pixcheckout
+    ports:
+      - "5432:5432"
+    volumes:
+      - pixcheckout-data:/var/lib/postgresql/data
+
+volumes:
+  pixcheckout-data:
